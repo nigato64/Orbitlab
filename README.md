@@ -50,7 +50,7 @@ pip install -r requirements.txt
 ## Project Roadmap
 
 - [x] Development environment setup
-- [ ] Celestial body modeling
+- [x] Celestial body modeling
 - [ ] Gravitational force calculation
 - [ ] Numerical integration
 - [ ] Orbital trajectory simulation
@@ -61,7 +61,7 @@ pip install -r requirements.txt
 
 ## Project Status
 
-Under development — Phase 0: Environment setup.
+Under development — Phase 1: Celestial body modeling completed.
 
 ## Author
 
