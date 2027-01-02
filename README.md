@@ -51,7 +51,7 @@ pip install -r requirements.txt
 
 - [x] Development environment setup
 - [x] Celestial body modeling
-- [ ] Gravitational force calculation
+- [x] Gravitational force calculation
 - [ ] Numerical integration
 - [ ] Orbital trajectory simulation
 - [ ] Solar system visualization
@@ -61,7 +61,7 @@ pip install -r requirements.txt
 
 ## Project Status
 
-Under development — Phase 1: Celestial body modeling completed.
+Under development — Phase 2: Gravitational force calculation completed.
 
 ## Author
 

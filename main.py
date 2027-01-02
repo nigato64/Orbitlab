@@ -1,4 +1,4 @@
-from orbitlab.physics import au_to_m, days_to_seconds
+from orbitlab.physics import au_to_m, days_to_seconds, gravitational_force, gravitational_acceleration
 from orbitlab.bodies import CelestialBody
 from orbitlab.constants import SOLAR_MASS
 
@@ -13,18 +13,22 @@ def main():
     
     sun = CelestialBody("Sun", SOLAR_MASS, 0, 0, 0, 0)
     earth = CelestialBody("Earth", 5.9722e24, au_to_m(1), 0, 0, 29780)
-    
-    print("earth :")
-    print(f"name : {earth.name}")
-    print(f"mass : {earth.mass} kg")
-    print(f"position : ({earth.x},{earth.y}) m")
-    print(f"velocity : ({earth.vx},{earth.vy}) m/s")
 
-    print("sun :")
-    print(f"name : {sun.name}")
-    print(f"mass : {sun.mass} kg")
-    print(f"position : ({sun.x},{sun.y}) m")
-    print(f"velocity : ({sun.vx},{sun.vy}) m/s") 
+    bodies = [sun, earth]
+
+    for body in bodies:
+        print(f"name : {body.name}")
+        print(f"mass : {body.mass} kg")
+        print(f"position : ({body.x},{body.y}) m")
+        print(f"velocity : ({body.vx},{body.vy}) m/s")
+    
+    force = gravitational_force(sun,earth)
+    print(f"Sun-Earth force : {force:.4e} N")
+
+    ax_earth, ay_earth = gravitational_acceleration(earth,sun)
+    print(f"Earth acceleration : ({ax_earth:.4e},{ay_earth:.4e}) m/s²")
+
+
 
  
 if __name__ == "__main__":
