@@ -33,7 +33,7 @@ def gravitational_force_vector(body, other):
 
 def gravitational_acceleration(body, other):
     (fx,fy) = gravitational_force_vector(body,other)
-    return (fx/body.mass,fy/other.mass)
+    return (fx/body.mass,fy/body.mass)
 
 
 

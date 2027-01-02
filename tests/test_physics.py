@@ -36,3 +36,12 @@ def test_same_position_is_rejected():
 
     with pytest.raises(ValueError):
         gravitational_force(a, b)
+
+def test_acceleration_uses_body_mass():
+    a = CelestialBody("A", 1000, 0, 0, 0, 0)
+    b = CelestialBody("B", 2000, 3, 4, 0, 0)
+
+    ax, ay = gravitational_acceleration(a, b)
+
+    assert ax == pytest.approx(3.203664e-09, rel=1e-6, abs=0)
+    assert ay == pytest.approx(4.271552e-09, rel=1e-6, abs=0)
